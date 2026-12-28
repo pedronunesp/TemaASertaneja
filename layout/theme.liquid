@@ -14,7 +14,7 @@
 
   if (window.location.hostname.indexOf('myshopify.com') !== -1) {
 
-    window.location.replace('https://asertanejaoficial.com.br' + window.location.pathname + window.location.search);
+    window.location.replace('https://www.asertanejaoficial.com.br' + window.location.pathname + window.location.search);
 
   }
 
@@ -45,7 +45,7 @@
       <meta name="description" content="{{ page_description | escape }}">
     {%- endif -%}
 
-    <link rel="canonical" href="{{ canonical_url }}">
+    <link rel="canonical" href="{{ canonical_url | split: request.host | last | prepend: 'https://www.asertanejaoficial.com.br' }}">
 
     {%- comment -%}Few prefech to increase performance on commonly used third-parties{%- endcomment -%}
     <link rel="preconnect" href="https://cdn.shopify.com">
